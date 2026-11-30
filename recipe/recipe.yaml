@@ -1,5 +1,5 @@
 context:
-  version: "1.5.0"
+  version: "1.5.1"
 
 package:
   name: pyrefly
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/facebook/pyrefly/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 87b240e0224a3050f03ff708efbd528ef52419078e2838eb41b63a897ea734e6
+  sha256: 26e9d1c340d792437c41798d56a61b1e4426b3f3deed0393492fb06fb21bdeda
 
 build:
   script:
